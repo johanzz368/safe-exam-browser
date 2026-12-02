@@ -1,4 +1,4 @@
-# Safe Exam Browser, Version 3.x
+# Soure cpde Safe Exam Browser, by SPARTAN PROJECT
 
 Refactored version of Safe Exam Browser for Windows with Chromium as integrated browser engine.
 
