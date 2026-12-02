@@ -1,4 +1,4 @@
-# Soure cpde Safe Exam Browser, by SPARTAN PROJECT
+# Soure code Safe Exam Browser, by SPARTAN PROJECT
 
 Refactored version of Safe Exam Browser for Windows with Chromium as integrated browser engine.
 
